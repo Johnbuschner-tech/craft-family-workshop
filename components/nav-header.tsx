@@ -33,6 +33,7 @@ export function NavHeader() {
               { label: "The Program", id: "program" },
               { label: "Curriculum", id: "curriculum" },
               { label: "Facilitators", id: "facilitators" },
+              { label: "For Families", id: "families" },
               { label: "FAQ", id: "faq" },
             ].map((item) => (
               <button
@@ -79,7 +80,8 @@ export function NavHeader() {
             { label: "The Program", id: "program" },
             { label: "Curriculum", id: "curriculum" },
             { label: "Facilitators", id: "facilitators" },
-            { label: "FAQ", id: "faq" },
+            { label: "For Families", id: "families" },
+              { label: "FAQ", id: "faq" },
           ].map((item) => (
             <button
               key={item.id}
