@@ -7,6 +7,7 @@ import { ProgramSection } from "@/components/program-section";
 import { CurriculumSection } from "@/components/curriculum-section";
 import { TestimonialsSection } from "@/components/testimonials-section";
 import { FacilitatorsSection } from "@/components/facilitators-section";
+import { FamiliesSection } from "@/components/families-section";
 import { FaqSection } from "@/components/faq-section";
 import { EnrollSection } from "@/components/enroll-section";
 import { Footer } from "@/components/footer";
@@ -21,6 +22,7 @@ export default function LandingPage() {
       <CurriculumSection />
       <TestimonialsSection />
       <FacilitatorsSection />
+      <FamiliesSection />
       <FaqSection />
       <EnrollSection />
       <Footer />
